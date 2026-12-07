@@ -671,7 +671,7 @@
     }
   ],
   "disclaimer": "Preço por passageiro pagante. Escopo original da fonte, taxas, bebê de colo, bagagem e inventário não são inferidos.",
-  "generated_at_utc": "2026-12-06T18:46:03Z",
+  "generated_at_utc": "2026-12-07T23:52:19Z",
   "history": {
     "description": "Menor preço confirmado por rota em cada consulta diária; não representa uma oferta específica.",
     "entries": [
@@ -38198,11 +38198,486 @@
         ],
         "run_id": "run-f714e0e67ab7e5e8a386",
         "status": "quota"
+      },
+      {
+        "recorded_at_utc": "2026-12-07T23:52:19Z",
+        "routes": [
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MCO",
+              "leg": "outbound",
+              "origin": "GRU"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "FLL",
+              "leg": "outbound",
+              "origin": "GRU"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MIA",
+              "leg": "outbound",
+              "origin": "GRU"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MCO",
+              "leg": "outbound",
+              "origin": "VCP"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "FLL",
+              "leg": "outbound",
+              "origin": "VCP"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MIA",
+              "leg": "outbound",
+              "origin": "VCP"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "GRU",
+              "leg": "return",
+              "origin": "MCO"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "VCP",
+              "leg": "return",
+              "origin": "MCO"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "GRU",
+              "leg": "return",
+              "origin": "FLL"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "VCP",
+              "leg": "return",
+              "origin": "FLL"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "GRU",
+              "leg": "return",
+              "origin": "MIA"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "VCP",
+              "leg": "return",
+              "origin": "MIA"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MCO",
+              "origin": "GRU",
+              "return_destination": "GRU",
+              "return_origin": "MCO"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MCO",
+              "origin": "GRU",
+              "return_destination": "VCP",
+              "return_origin": "MCO"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MCO",
+              "origin": "GRU",
+              "return_destination": "GRU",
+              "return_origin": "FLL"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MCO",
+              "origin": "GRU",
+              "return_destination": "VCP",
+              "return_origin": "FLL"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MCO",
+              "origin": "GRU",
+              "return_destination": "GRU",
+              "return_origin": "MIA"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MCO",
+              "origin": "GRU",
+              "return_destination": "VCP",
+              "return_origin": "MIA"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "FLL",
+              "origin": "GRU",
+              "return_destination": "GRU",
+              "return_origin": "MCO"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "FLL",
+              "origin": "GRU",
+              "return_destination": "VCP",
+              "return_origin": "MCO"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "FLL",
+              "origin": "GRU",
+              "return_destination": "GRU",
+              "return_origin": "FLL"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "FLL",
+              "origin": "GRU",
+              "return_destination": "VCP",
+              "return_origin": "FLL"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "FLL",
+              "origin": "GRU",
+              "return_destination": "GRU",
+              "return_origin": "MIA"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "FLL",
+              "origin": "GRU",
+              "return_destination": "VCP",
+              "return_origin": "MIA"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MIA",
+              "origin": "GRU",
+              "return_destination": "GRU",
+              "return_origin": "MCO"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MIA",
+              "origin": "GRU",
+              "return_destination": "VCP",
+              "return_origin": "MCO"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MIA",
+              "origin": "GRU",
+              "return_destination": "GRU",
+              "return_origin": "FLL"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MIA",
+              "origin": "GRU",
+              "return_destination": "VCP",
+              "return_origin": "FLL"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MIA",
+              "origin": "GRU",
+              "return_destination": "GRU",
+              "return_origin": "MIA"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MIA",
+              "origin": "GRU",
+              "return_destination": "VCP",
+              "return_origin": "MIA"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MCO",
+              "origin": "VCP",
+              "return_destination": "GRU",
+              "return_origin": "MCO"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MCO",
+              "origin": "VCP",
+              "return_destination": "VCP",
+              "return_origin": "MCO"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MCO",
+              "origin": "VCP",
+              "return_destination": "GRU",
+              "return_origin": "FLL"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MCO",
+              "origin": "VCP",
+              "return_destination": "VCP",
+              "return_origin": "FLL"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MCO",
+              "origin": "VCP",
+              "return_destination": "GRU",
+              "return_origin": "MIA"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MCO",
+              "origin": "VCP",
+              "return_destination": "VCP",
+              "return_origin": "MIA"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "FLL",
+              "origin": "VCP",
+              "return_destination": "GRU",
+              "return_origin": "MCO"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "FLL",
+              "origin": "VCP",
+              "return_destination": "VCP",
+              "return_origin": "MCO"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "FLL",
+              "origin": "VCP",
+              "return_destination": "GRU",
+              "return_origin": "FLL"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "FLL",
+              "origin": "VCP",
+              "return_destination": "VCP",
+              "return_origin": "FLL"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "FLL",
+              "origin": "VCP",
+              "return_destination": "GRU",
+              "return_origin": "MIA"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "FLL",
+              "origin": "VCP",
+              "return_destination": "VCP",
+              "return_origin": "MIA"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MIA",
+              "origin": "VCP",
+              "return_destination": "GRU",
+              "return_origin": "MCO"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MIA",
+              "origin": "VCP",
+              "return_destination": "VCP",
+              "return_origin": "MCO"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MIA",
+              "origin": "VCP",
+              "return_destination": "GRU",
+              "return_origin": "FLL"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MIA",
+              "origin": "VCP",
+              "return_destination": "VCP",
+              "return_origin": "FLL"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MIA",
+              "origin": "VCP",
+              "return_destination": "GRU",
+              "return_origin": "MIA"
+            },
+            "status": "quota"
+          },
+          {
+            "minimum_price": null,
+            "route": {
+              "destination": "MIA",
+              "origin": "VCP",
+              "return_destination": "VCP",
+              "return_origin": "MIA"
+            },
+            "status": "quota"
+          }
+        ],
+        "run_id": "run-4d343e6fe8afbf1f1390",
+        "status": "quota"
       }
     ],
     "kind": "daily_route_minimum"
   },
-  "last_run_id": "run-f714e0e67ab7e5e8a386",
+  "last_run_id": "run-4d343e6fe8afbf1f1390",
   "offers": [
     {
       "baggage": {
@@ -38281,7 +38756,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -38361,7 +38836,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -38441,7 +38916,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -38521,7 +38996,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -38601,7 +39076,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -38681,7 +39156,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -38761,7 +39236,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -38841,7 +39316,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -38921,7 +39396,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -38984,7 +39459,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -39081,7 +39556,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -39178,7 +39653,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -39259,7 +39734,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -39340,7 +39815,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -39421,7 +39896,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -39502,7 +39977,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -39583,7 +40058,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -39664,7 +40139,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -39745,7 +40220,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -39826,7 +40301,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -39907,7 +40382,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -39988,7 +40463,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -40069,7 +40544,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -40150,7 +40625,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -40231,7 +40706,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -40312,7 +40787,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -40393,7 +40868,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -40474,7 +40949,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -40555,7 +41030,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -40636,7 +41111,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -40717,7 +41192,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -40798,7 +41273,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -40879,7 +41354,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -40960,7 +41435,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -41041,7 +41516,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -41122,7 +41597,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -41203,7 +41678,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -41284,7 +41759,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -41365,7 +41840,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -41446,7 +41921,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -41527,7 +42002,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -41608,7 +42083,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -41689,7 +42164,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -41770,7 +42245,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -41851,7 +42326,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -41932,7 +42407,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -42013,7 +42488,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -42094,7 +42569,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -42175,7 +42650,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -42256,7 +42731,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -42337,7 +42812,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -42418,7 +42893,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -42499,7 +42974,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -42580,7 +43055,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -42661,7 +43136,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -42742,7 +43217,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -42823,7 +43298,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -42904,7 +43379,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -42985,7 +43460,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -43066,7 +43541,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -43147,7 +43622,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -43228,7 +43703,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -43309,7 +43784,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -43390,7 +43865,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -43470,7 +43945,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -43550,7 +44025,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -43630,7 +44105,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -43710,7 +44185,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -43790,7 +44265,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -43870,7 +44345,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -43967,7 +44442,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -44047,7 +44522,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -44127,7 +44602,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -44208,7 +44683,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -44272,7 +44747,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -44336,7 +44811,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -44417,7 +44892,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -44498,7 +44973,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -44579,7 +45054,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -44660,7 +45135,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -44741,7 +45216,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -44822,7 +45297,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -44903,7 +45378,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -44984,7 +45459,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -45065,7 +45540,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -45146,7 +45621,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -45227,7 +45702,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -45308,7 +45783,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -45389,7 +45864,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -45470,7 +45945,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -45551,7 +46026,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -45632,7 +46107,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -45696,7 +46171,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -45760,7 +46235,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -45841,7 +46316,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -45922,7 +46397,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -46003,7 +46478,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -46084,7 +46559,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -46165,7 +46640,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -46246,7 +46721,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -46327,7 +46802,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -46408,7 +46883,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -46489,7 +46964,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -46570,7 +47045,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -46651,7 +47126,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -46732,7 +47207,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -46813,7 +47288,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -46894,7 +47369,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -46975,7 +47450,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -47039,7 +47514,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -47103,7 +47578,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -47184,7 +47659,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -47265,7 +47740,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -47346,7 +47821,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -47427,7 +47902,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -47508,7 +47983,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -47589,7 +48064,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -47670,7 +48145,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -48185,7 +48660,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -48248,7 +48723,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -48328,7 +48803,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -48408,7 +48883,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -48488,7 +48963,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -48568,7 +49043,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -48648,7 +49123,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -48728,7 +49203,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -48809,7 +49284,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -48873,7 +49348,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -48937,7 +49412,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -49018,7 +49493,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -49099,7 +49574,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -49180,7 +49655,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -49261,7 +49736,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -49342,7 +49817,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -49406,7 +49881,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -49470,7 +49945,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -49534,7 +50009,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -49598,7 +50073,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -49679,7 +50154,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -49743,7 +50218,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -49807,7 +50282,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -49888,7 +50363,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -49952,7 +50427,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -50016,7 +50491,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -50080,7 +50555,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -50144,7 +50619,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -50225,7 +50700,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -50306,7 +50781,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -50370,7 +50845,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -50434,7 +50909,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -50515,7 +50990,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -50596,7 +51071,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -50677,7 +51152,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -50758,7 +51233,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -50839,7 +51314,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -50903,7 +51378,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -50967,7 +51442,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -51031,7 +51506,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -51095,7 +51570,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -51159,7 +51634,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -51223,7 +51698,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -51287,7 +51762,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -51368,7 +51843,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -51449,7 +51924,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -51530,7 +52005,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -51611,7 +52086,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -51692,7 +52167,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -51773,7 +52248,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -51837,7 +52312,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -51901,7 +52376,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -51965,7 +52440,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -52046,7 +52521,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -52110,7 +52585,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -52174,7 +52649,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -52255,7 +52730,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -52319,7 +52794,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -52383,7 +52858,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -52447,7 +52922,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -52511,7 +52986,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -52575,7 +53050,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -52639,7 +53114,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -52703,7 +53178,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -52784,7 +53259,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -52865,7 +53340,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -52945,7 +53420,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -53025,7 +53500,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -53105,7 +53580,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -53185,7 +53660,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -53265,7 +53740,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -53345,7 +53820,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -53425,7 +53900,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -53488,7 +53963,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -53551,7 +54026,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -53614,7 +54089,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -53677,7 +54152,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -53740,7 +54215,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -53803,7 +54278,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -53883,7 +54358,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -53963,7 +54438,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -54043,7 +54518,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -54123,7 +54598,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -54203,7 +54678,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -54283,7 +54758,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -54363,7 +54838,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -54443,7 +54918,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -54523,7 +54998,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -54586,7 +55061,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -54649,7 +55124,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -54729,7 +55204,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -54792,7 +55267,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -54889,7 +55364,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -54969,7 +55444,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -55066,7 +55541,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -55146,7 +55621,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -55209,7 +55684,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -55272,7 +55747,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -55335,7 +55810,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -55398,7 +55873,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -55461,7 +55936,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -55524,7 +55999,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -55604,7 +56079,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -55718,7 +56193,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -55798,7 +56273,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -55895,7 +56370,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -56009,7 +56484,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -56123,7 +56598,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -56220,7 +56695,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -56317,7 +56792,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -56414,7 +56889,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -56511,7 +56986,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -56608,7 +57083,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -56706,7 +57181,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -56770,7 +57245,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -56868,7 +57343,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -56966,7 +57441,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -57064,7 +57539,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -57162,7 +57637,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -57422,7 +57897,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -57486,7 +57961,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -57584,7 +58059,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -57648,7 +58123,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -57746,7 +58221,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -57810,7 +58285,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -57908,7 +58383,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -58006,7 +58481,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -58104,7 +58579,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -58202,7 +58677,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -58265,7 +58740,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -58362,7 +58837,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -58459,7 +58934,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -58557,7 +59032,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -58655,7 +59130,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -58719,7 +59194,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -58817,7 +59292,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -58881,7 +59356,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -58962,7 +59437,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -59060,7 +59535,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -59124,7 +59599,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -59188,7 +59663,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -59269,7 +59744,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -59367,7 +59842,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -59465,7 +59940,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -59563,7 +60038,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -59627,7 +60102,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -59691,7 +60166,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -59789,7 +60264,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -59853,7 +60328,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -59917,7 +60392,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -59998,7 +60473,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -60096,7 +60571,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -60194,7 +60669,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -60292,7 +60767,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -60373,7 +60848,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -60471,7 +60946,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -60569,7 +61044,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -60667,7 +61142,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -60731,7 +61206,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -60795,7 +61270,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -60893,7 +61368,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -60956,7 +61431,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -61053,7 +61528,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -61116,7 +61591,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -61196,7 +61671,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -61293,7 +61768,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -61373,7 +61848,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -61470,7 +61945,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -64729,7 +65204,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -64809,7 +65284,7 @@
       },
       "route_verified": true,
       "source": "best_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -64906,7 +65381,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -65003,7 +65478,7 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     },
     {
@@ -65100,84 +65575,84 @@
       },
       "route_verified": true,
       "source": "other_flights",
-      "stale": false,
+      "stale": true,
       "status": "complete"
     }
   ],
   "presentation": {
-    "generated_at": "2026-12-06T15:46:03.066983-03:00",
+    "generated_at": "2026-12-07T20:52:19.479389-03:00",
     "timezone": "America/Sao_Paulo"
   },
   "routes": {
     "FLL-GRU:return": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "FLL-VCP:return": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-FLL:FLL-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-FLL:FLL-VCP": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-FLL:MCO-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-FLL:MCO-VCP": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-FLL:MIA-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-FLL:MIA-VCP": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-FLL:outbound": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-MCO:FLL-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-MCO:FLL-VCP": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-MCO:MCO-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-MCO:MCO-VCP": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-MCO:MIA-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-MCO:MIA-VCP": {
       "last_success_at_utc": "2026-12-05T18:49:16Z",
@@ -65186,68 +65661,68 @@
     },
     "GRU-MCO:outbound": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-MIA:FLL-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-MIA:FLL-VCP": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-MIA:MCO-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-MIA:MCO-VCP": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-MIA:MIA-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-MIA:MIA-VCP": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "GRU-MIA:outbound": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "MCO-GRU:return": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "MCO-VCP:return": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "MIA-GRU:return": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "MIA-VCP:return": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "VCP-FLL:FLL-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "VCP-FLL:FLL-VCP": {
       "last_success_at_utc": "2026-12-05T18:49:16Z",
@@ -65256,63 +65731,63 @@
     },
     "VCP-FLL:MCO-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "VCP-FLL:MCO-VCP": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "VCP-FLL:MIA-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "VCP-FLL:MIA-VCP": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "VCP-FLL:outbound": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "VCP-MCO:FLL-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "VCP-MCO:FLL-VCP": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "VCP-MCO:MCO-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "VCP-MCO:MCO-VCP": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "VCP-MCO:MIA-GRU": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "VCP-MCO:MIA-VCP": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "VCP-MCO:outbound": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     },
     "VCP-MIA:FLL-GRU": {
       "last_success_at_utc": "2026-12-05T18:49:16Z",
@@ -65346,8 +65821,8 @@
     },
     "VCP-MIA:outbound": {
       "last_success_at_utc": "2026-12-06T18:46:03Z",
-      "stale": false,
-      "status": "success"
+      "stale": true,
+      "status": "stale_data"
     }
   },
   "schema_version": 1,
